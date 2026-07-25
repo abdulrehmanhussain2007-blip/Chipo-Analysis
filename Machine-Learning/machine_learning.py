@@ -4,10 +4,6 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import matplotlib
 matplotlib.use('TkAgg')
-#from sklearn.model_selection import train_test_split
-#from sklearn.linear_model import LinearRegression
-#from sklearn.model_selection import train_test_split
-#X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.33, random_state=42)
 df=pd.read_csv("data.csv")
 print(df.head())
 print(df.describe())
